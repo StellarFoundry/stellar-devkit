@@ -2,10 +2,10 @@
 name = "devkit-core"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 license.workspace = true
 authors.workspace = true
 repository.workspace = true
-homepage.workspace = true
 documentation = "https://docs.rs/devkit-core"
 keywords = ["stellar", "soroban", "devkit", "developer-tools"]
 categories = ["development-tools"]

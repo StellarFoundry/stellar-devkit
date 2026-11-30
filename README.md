@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/StellarFoundry/stellar-devkit/actions/workflows/ci.yml/badge.svg)](https://github.com/StellarFoundry/stellar-devkit/actions/workflows/ci.yml)
 [![MSRV 1.91](https://img.shields.io/badge/MSRV-1.91-blue)](Cargo.toml)
+[![Docs](https://img.shields.io/badge/docs-stellarfoundry.github.io-blue)](https://stellarfoundry.github.io/stellar-devkit/)
 
 Developer infrastructure toolkit for the Stellar and Soroban ecosystem.
 
@@ -18,6 +19,23 @@ The core works fully **offline** and never requires AI.
 > crates.io publication is still pending. See
 > [docs/PROJECT_STATUS.md](docs/PROJECT_STATUS.md) for exactly what works
 > today. Only documented features exist.
+
+## Try it in a minute
+
+```bash
+git clone https://github.com/StellarFoundry/stellar-devkit
+cd stellar-devkit
+cargo run -q -p devkit-cli -- scval --format json AAAAAwAAACo=
+# {"kind":"scval","value":{"u32":42}}
+
+bash demo/run-demo.sh    # or: pwsh demo/run-demo.ps1
+```
+
+The full tour decodes a real Soroban testnet transaction and SCVal, inspects a
+WASM artifact, and emits a SARIF report — the recorded output is in
+[docs/DEMO.md](docs/DEMO.md). Everything except the last `rpc-health` step is
+offline. Not sure whether DevKit or `stellar-cli` is the right tool? See
+[docs/COOKBOOK.md](docs/COOKBOOK.md).
 
 ## What works today
 
@@ -130,6 +148,8 @@ WASM module, emits SARIF, and optionally checks testnet RPC health. See
 - [Configuration](docs/CONFIGURATION.md)
 - [Implemented capabilities](docs/IMPLEMENTED_CAPABILITIES.md)
 - [Testnet demo](demo/README.md)
+- [Demo transcript](docs/DEMO.md)
+- [Cookbook: DevKit or stellar-cli](docs/COOKBOOK.md)
 - [Publishing to crates.io](docs/PUBLISHING.md)
 - [Memory measurement](docs/MEMORY.md)
 - [Testing guide](docs/TESTING.md)
