@@ -11,7 +11,7 @@ members = [
 ]
 
 [workspace.package]
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 rust-version = "1.91"
 license = "Apache-2.0"
@@ -29,12 +29,12 @@ stellar-strkey = "0.0.18"
 reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "rustls-tls"] }
 wasmparser = "0.219"
 
-devkit-core = { path = "crates/devkit-core", version = "0.1.0" }
-devkit-xdr = { path = "crates/devkit-xdr", version = "0.1.0" }
-devkit-rpc = { path = "crates/devkit-rpc", version = "0.1.0" }
-devkit-contract = { path = "crates/devkit-contract", version = "0.1.0" }
-devkit-analysis = { path = "crates/devkit-analysis", version = "0.1.0" }
-devkit-config = { path = "crates/devkit-config", version = "0.1.0" }
+devkit-core = { path = "crates/devkit-core", version = "0.1.1" }
+devkit-xdr = { path = "crates/devkit-xdr", version = "0.1.1" }
+devkit-rpc = { path = "crates/devkit-rpc", version = "0.1.1" }
+devkit-contract = { path = "crates/devkit-contract", version = "0.1.1" }
+devkit-analysis = { path = "crates/devkit-analysis", version = "0.1.1" }
+devkit-config = { path = "crates/devkit-config", version = "0.1.1" }
 
 [profile.release]
 lto = "thin"

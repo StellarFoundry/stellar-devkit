@@ -385,7 +385,7 @@ dependencies = [
 
 [[package]]
 name = "devkit-analysis"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "devkit-contract",
  "serde",
@@ -394,7 +394,7 @@ dependencies = [
 
 [[package]]
 name = "devkit-cli"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "clap",
  "devkit-analysis",
@@ -408,7 +408,7 @@ dependencies = [
 
 [[package]]
 name = "devkit-config"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "serde",
  "toml",
@@ -416,7 +416,7 @@ dependencies = [
 
 [[package]]
 name = "devkit-contract"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "devkit-core",
  "serde",
@@ -427,7 +427,7 @@ dependencies = [
 
 [[package]]
 name = "devkit-core"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "serde",
  "serde_json",
@@ -437,7 +437,7 @@ dependencies = [
 
 [[package]]
 name = "devkit-rpc"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "devkit-core",
  "reqwest",
@@ -448,7 +448,7 @@ dependencies = [
 
 [[package]]
 name = "devkit-xdr"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "devkit-core",
  "serde",
