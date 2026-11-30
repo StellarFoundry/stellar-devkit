@@ -58,3 +58,13 @@ Out of scope:
 See the security boundaries in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 Every security claim in this repository must be backed by implementation and
 tests; if it is not, treat it as unverified.
+
+## Dependency auditing
+
+`cargo audit` runs on every change to `Cargo.lock` or a manifest, and weekly.
+The only advisory currently suppressed is `RUSTSEC-2026-0543` ("chrono is
+unmaintained"), an info-level notice for a crate that reaches the lock file
+transitively through `serde_with`/`stellar-xdr`. It carries no vulnerability and
+no fixed release exists; the suppression and its reason live in `audit.toml`.
+Vulnerability advisories are never suppressed — they are fixed by upgrading,
+starting with the earliest patched release.
