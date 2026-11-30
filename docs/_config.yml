@@ -1,0 +1,9 @@
+title: StellarFoundry DevKit
+description: Developer infrastructure for Stellar and Soroban — decode XDR/SCVal, inspect WASM, validate RPC endpoints, from the command line.
+theme: jekyll-theme-cayman
+show_downloads: false
+
+# Only the documentation pages are part of the site; everything is plain
+# Markdown so the Pages build stays reproducible.
+exclude:
+  - "*.xdr"
