@@ -23,6 +23,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   response. See `docs/NETWORK_SECURITY.md`.
 - Updated `heapless` from `0.9.3` to `0.9.4` (through `stellar-strkey`) to clear
   RUSTSEC-2026-0574, a use-after-free in `FindMutView::pop`.
+- Updated `url` from `2.5.8` to `2.5.9` to clear RUSTSEC-2026-0592. The
+  audit policy is documented in `SECURITY.md`; `audit.toml` suppresses one
+  info-level unmaintained notice for a transitive crate and nothing else.
 
 ### Added (continued)
 

@@ -1,0 +1,6 @@
+[advisories]
+# RUSTSEC-2026-0543: "chrono is unmaintained" (info-level, no vulnerability and
+# no patched release). chrono is not a direct dependency; it reaches the lock
+# file through serde_with, which stellar-xdr pulls in. Ignoring it here keeps
+# the audit signal on real vulnerabilities until that upstream chain drops it.
+ignore = ["RUSTSEC-2026-0543"]
