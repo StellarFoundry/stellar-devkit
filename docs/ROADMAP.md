@@ -49,8 +49,7 @@ There are 110 open issues. The counts below come from the current labels.
 | 13 Documentation | RPC, XDR/SCVal, contract, security authoring, configuration guides | 5 |
 
 The exact issue numbers, titles, and dependencies are in
-[ISSUE_BACKLOG.md](ISSUE_BACKLOG.md). See also [PROJECT_STATUS.md](PROJECT_STATUS.md)
-and [WAVE_BOARD.md](WAVE_BOARD.md).
+[ISSUE_BACKLOG.md](ISSUE_BACKLOG.md). See also [PROJECT_STATUS.md](PROJECT_STATUS.md).
 
 ## Future (not yet specified)
 

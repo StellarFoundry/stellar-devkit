@@ -9,19 +9,22 @@ Thanks for helping build developer infrastructure for Stellar and Soroban.
 - Do not claim a feature works unless it is implemented and tested.
 - Keep the core usable without AI and without network access by default.
 
-## Contributing through a Wave
-
-If you are contributing through an open-source Wave:
+## Working on an issue
 
 - **Request assignment on an issue before starting.** Do not open a pull request
   for an issue you have not been assigned.
-- Each issue has a `difficulty/*` label describing its scope. Drips determines
-  applicable points and budgets through its own system.
+- Each issue has a `difficulty/*` label describing its scope.
 - Your pull request must include `Closes #<issue-number>`.
 - Run the local gate before opening the PR: `cargo fmt --all -- --check`,
-  `cargo clippy --all-targets --all-features -- -D warnings`, `cargo test --all`.
+  `cargo clippy --all-targets --all-features -- -D warnings`,
+  `cargo test --workspace`.
 
-See [`docs/WAVE.md`](docs/WAVE.md) for the full process.
+## Independence of contributions
+
+Contributions are counted only when they come from an independent person.
+Maintainers must not use alternate or shared accounts to submit work, and must
+not push commits into someone else's pull request to inflate its history. If a
+change lands that way, it is reverted and not credited.
 
 ## Setup
 

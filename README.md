@@ -1,5 +1,8 @@
 # StellarFoundry DevKit
 
+[![CI](https://github.com/StellarFoundry/stellar-devkit/actions/workflows/ci.yml/badge.svg)](https://github.com/StellarFoundry/stellar-devkit/actions/workflows/ci.yml)
+[![MSRV 1.91](https://img.shields.io/badge/MSRV-1.91-blue)](Cargo.toml)
+
 Developer infrastructure toolkit for the Stellar and Soroban ecosystem.
 
 `stellar-devkit` composes with official tooling — it does **not** reimplement
@@ -132,9 +135,6 @@ WASM module, emits SARIF, and optionally checks testnet RPC health. See
 - [Testing guide](docs/TESTING.md)
 - [Project status](docs/PROJECT_STATUS.md)
 - [Roadmap](docs/ROADMAP.md)
-- [Contributing through Drips Wave](docs/WAVE.md)
-- [Drips readiness checklist](docs/DRIPS_READINESS.md)
-- [Final audit](docs/FINAL_AUDIT.md)
 
 ## Contributing
 

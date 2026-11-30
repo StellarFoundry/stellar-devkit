@@ -33,9 +33,8 @@ The merge commit is `aec759c`. CI and the RustSec audit are green on `main`.
 - Security: RustSec dependency audit workflow, bounded malformed-XDR regression
   corpus, fuzz targets, and a manual SARIF upload workflow for GitHub code
   scanning.
-- Release preparation: release-validation workflow, release checklist,
-  implementation-capabilities documentation, updated changelog, and Drips
-  readiness checklist.
+- Release preparation: release-validation workflow, release checklist, and
+  implementation-capabilities documentation.
 
 ## Verified CI status
 
@@ -85,21 +84,18 @@ crates.io publication is prepared but not executed: the `Publish` workflow and
 
 ## Contributor backlog
 
-There are 110 open issues: 77 Drips-ready, 24 blocked by dependencies, 6 needing
-revision, and 3 deferred. #20 and #33 were closed as completed after the merge;
-#1, #7, and #25 are partially implemented and marked `status/needs-revision`.
-The backlog is a roadmap, not a list of completed features. Audit counts, labels, and issue descriptions must not be presented as
-proof that the corresponding work is implemented.
+There are 110 open issues: 77 ready for contribution, 24 blocked by
+dependencies, 6 needing revision, and 3 deferred. #20 and #33 were closed as
+completed after the merge; #1, #7, and #25 are partially implemented and marked
+`status/needs-revision`. The backlog is a roadmap, not a list of completed
+features. Issue counts, labels, and descriptions must not be presented as proof
+that the corresponding work is implemented.
 
-See [ISSUE_BACKLOG.md](ISSUE_BACKLOG.md),
-[DRIPS_ISSUE_QUALITY_AUDIT.md](DRIPS_ISSUE_QUALITY_AUDIT.md), and
-[WAVE_BOARD.md](WAVE_BOARD.md).
+See [ISSUE_BACKLOG.md](ISSUE_BACKLOG.md) and [ROADMAP.md](ROADMAP.md).
 
-## Drips documents
+## Related documents
 
-- [Drips readiness checklist](DRIPS_READINESS.md)
-- [Drips application draft](DRIPS_APPLICATION_DRAFT.md)
-- [Appeal summary](APPEAL.md)
-- [Issue audit](DRIPS_ISSUE_AUDIT.md)
-- [Contributing through Drips Wave](WAVE.md)
 - [Why DevKit](WHY_DEVKIT.md)
+- [Roadmap](ROADMAP.md)
+- [Publishing to crates.io](PUBLISHING.md)
+- [Implemented capabilities](IMPLEMENTED_CAPABILITIES.md)

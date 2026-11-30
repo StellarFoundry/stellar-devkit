@@ -22,13 +22,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   redirects are followed. The final URL is checked again before reading the
   response. See `docs/NETWORK_SECURITY.md`.
 
-## [Unreleased]
-
-### Added
+### Added (continued)
 
 - Cross-platform tests for XDR big-endian encoding, path separator handling,
   `..` normalization, and CRLF input across the CI operating systems. See
   `docs/TESTING.md`.
+
+### Changed
+
+- Documentation cleanup: removed the internal application, audit, and planning
+  notes (`docs/APPEAL.md`, `docs/DRIPS_*.md`, `docs/WAVE*.md`,
+  `docs/FINAL_AUDIT.md`, `docs/BUILD_REPORT.md`). Project state now lives in
+  `docs/PROJECT_STATUS.md`, `docs/ROADMAP.md`, and `docs/ISSUE_BACKLOG.md`.
+- `CONTRIBUTING.md` states the contribution-independence rule and links the
+  issue workflow instead of a program-specific page.
 
 ## [0.1.0] - 2026-10-28
 
